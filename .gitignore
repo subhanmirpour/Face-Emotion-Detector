@@ -1,0 +1,77 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# -----------------------------
+# Data and Models
+# -----------------------------
+# Don’t upload big datasets or trained models to Git
+data/
+models/
+
+# -----------------------------
+# OS Specific
+# -----------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -----------------------------
+# Logs and Temporary Files
+# -----------------------------
+*.log
+*.tmp
+*.bak
+*.old
+*.csv
+*.xlsx
+
+# -----------------------------
+# PyTorch / Machine Learning
+# -----------------------------
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Cache files
+__pycache__/
+.cache/
+torch_cache/
+*.npy
+*.npz
+
+# -----------------------------
+# Project Specific
+# -----------------------------
+# Ignore test outputs and experiment folders
+outputs/
+runs/
